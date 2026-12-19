@@ -53,3 +53,10 @@ Riferimento: Dvorak CC et al. J Allergy Clin Immunol. 2023;151:539-546. https://
 - Logo originale anche nell’intestazione; grafica applicativa da approvare per la distribuzione istituzionale. Il marchio non è incluso nella licenza del software.
 - Caricare i dieci file nella radice del repository esistente, incluso il nuovo ipinet-logo.png. Nessuna modifica al motore PIDTC o al formato del registro e dei backup.
 - Prima di aggiornare salvare un backup JSON; chiudere tutte le finestre, riaprire online e controllare PWA 3.2. iOS può mantenere la vecchia icona: se necessario rimuovere e ricreare l’app dalla schermata Home solo dopo avere verificato il backup.
+
+ ##LICENCE
+The SCID Diagnostic Classifier is distributed under the GNU Affero General Public License v3.0.
+
+The IPINet and AIEOP names, logos and institutional identities are not covered by the software license. Their use requires authorization from the respective rights holders.
+
+This software is a research prototype based on the PIDTC 2022 definitions and is not intended to replace specialist clinical judgment.
