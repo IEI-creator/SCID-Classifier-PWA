@@ -3,7 +3,7 @@
   "name": "SCID Diagnostic Classifier – PIDTC 2022",
   "short_name": "SCID Classifier",
   "lang": "it",
-  "description": "Registro multipaziente e classificazione PIDTC 2022. Prototipo di ricerca.",
+  "description": "SCID Diagnostic Classifier, distribuito attraverso IPINet–AIEOP. Prototipo di ricerca, PIDTC 2022.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

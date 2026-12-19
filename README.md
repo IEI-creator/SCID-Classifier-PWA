@@ -1,4 +1,4 @@
-# SCID Diagnostic Classifier - PWA 3.0
+# SCID Diagnostic Classifier - PWA 3.2
 
 Prototipo di ricerca basato su SCID Classifier 3.0 (PIDTC 2022). Il motore diagnostico, il registro e i dati esportati sono identici alla versione Android v3 originale. Sono stati adattati l'interfaccia mobile, il salvataggio dei file e il supporto offline.
 
@@ -36,3 +36,20 @@ Verifiche effettuate: sintassi JavaScript, manifest e icone, equivalenza del mot
 Sostituire i file del sito e incrementare BUILD in sw.js ad ogni modifica degli asset. Salvare un backup prima di chiudere tutte le finestre dell'app e riaprirla per attivare il nuovo service worker. Non cancellare i dati del sito senza un backup JSON.
 
 Riferimento: Dvorak CC et al. J Allergy Clin Immunol. 2023;151:539-546. https://doi.org/10.1016/j.jaci.2022.10.022
+
+## Versione PWA 3.1
+
+- Intestazione: Distribuito attraverso IPINet–AIEOP (attribuzione richiesta dal responsabile del progetto, da confermare prima della pubblicazione istituzionale; nessun logo utilizzato).
+- Pulsante di installazione con prompt nei browser compatibili e istruzioni negli altri, incluso iOS.
+- QR code locale e condivisione del solo indirizzo pubblico.
+- Stato offline e controllo aggiornamenti con avviso di nuova versione disponibile. Nessun ricaricamento forzato.
+- Motore PIDTC, struttura dei dati, chiave di archiviazione e formato JSON 3 invariati. Salvare un backup prima di aggiornare.
+- Caricare i nove file contenuti nello ZIP nella radice dello stesso repository. Sostituire quelli esistenti, aggiungere qr-scid.png. Non eliminare dati del sito.
+- Licenza proposta: GPL-3.0. Non applicata automaticamente: scegliere il titolare del copyright e confermare la licenza prima di aggiungere LICENSE. Il marchio IPINet–AIEOP non è concesso in licenza dal software.
+
+## Versione PWA 3.2
+
+- Nuova icona con logo IPINet originale estratto dal PowerPoint fornito dal responsabile del progetto, fascia azzurra/arancione e simbolo della scheda clinica.
+- Logo originale anche nell’intestazione; grafica applicativa da approvare per la distribuzione istituzionale. Il marchio non è incluso nella licenza del software.
+- Caricare i dieci file nella radice del repository esistente, incluso il nuovo ipinet-logo.png. Nessuna modifica al motore PIDTC o al formato del registro e dei backup.
+- Prima di aggiornare salvare un backup JSON; chiudere tutte le finestre, riaprire online e controllare PWA 3.2. iOS può mantenere la vecchia icona: se necessario rimuovere e ricreare l’app dalla schermata Home solo dopo avere verificato il backup.

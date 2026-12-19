@@ -1,10 +1,10 @@
 // Static application shell only. Never cache patient data or exported files.
 // Increment BUILD whenever any published asset changes.
-const BUILD = '3.0-pwa.1';
+const BUILD = '3.2-pwa.1';
 const PREFIX = 'scid-pwa:' + self.registration.scope + ':';
 const CACHE = PREFIX + BUILD;
 const SHELL = new URL('./index.html', self.registration.scope).href;
-const ASSETS = ['./index.html','./manifest.webmanifest','./pwa.js','./icon-180.png','./icon-192.png','./icon-512.png'].map(x=>new URL(x,self.registration.scope).href);
+const ASSETS = ['./index.html','./manifest.webmanifest','./pwa.js','./icon-180.png','./icon-192.png','./icon-512.png','./qr-scid.png','./ipinet-logo.png'].map(x=>new URL(x,self.registration.scope).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})))));
   // Do not force-reload active pages; updates activate when old clients close.
